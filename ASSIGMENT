@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main> 
+        <section>
+            <h1>
+               Best Nigerian Jollof Rice Recipe
+            </h1>
+        </section>
+        <section>
+            <h2>
+                ingredients
+            </h2>
+            <ul>
+                <li>
+                    3 cups of parboiled long grain rice
+                </li>
+                <li>
+                    3 ripe tomatoes,chooped
+                </li>
+                <li>
+                  2 red bell pepper,chooped  
+                </li>
+                <li>
+                    1 large onion,chooped
+                </li>
+                <li>
+                    1 cup of red palm oil
+                </li>
+                <li>
+                    3 cups of chicken stock
+                </li>
+                <li>
+                    4 chicken drumsticks,seasoned
+                </li>
+                <li>
+                    2 ripe plantain,sliced and fried
+                </li>
+                <li>
+                    1 tsp of thyme(dried)
+                </li>
+                <li>
+                    1 tsp curry powder
+                </li>
+                <li>
+                    salt to  taste
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>
+                STEPS
+            </h2>
+            <ol>
+                <li>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum quaerat repellendus maiores expedita vitae animi dolores sapiente ducimus? Provident nemo porro ad facilis qui non incidunt iure quos eaque perferendis!
+                </li>
+                <li>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Totam suscipit sed eligendi consequatur! Ex alias voluptate architecto asperiores necessitatibus magni quas quod vel cum, corporis ea repudiandae repellat nam ipsum?
+                </li>
+                <li>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus, obcaecati, voluptas odit voluptates ullam corporis, praesentium nobis adipisci quo suscipit cumque! Labore blanditiis similique consequuntur animi non optio modi quo.
+                </li>
+                <li>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos neque amet hic quas nobis! Alias similique quibusdam illo. Unde, maiores nostrum. Qui, praesentium eos enim soluta excepturi sequi et numquam.
+                </li>
+            </ol>
+        </section>
+        </main>
+        </body>
